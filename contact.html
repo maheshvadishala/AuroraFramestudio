@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AuroraFrame Studios</title>
+    <meta name="description" content="Get in touch with AuroraFrame Studios — a premium photography &amp; cinematography studio. Ask questions, request custom quotes, or book a session.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Premium Design System stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 60px;
+            padding: 100px 0;
+            background: var(--bg-primary);
+        }
+        .contact-intro h2 { font-size: 2.8rem; font-weight: 700; margin: 15px 0; text-transform: uppercase; }
+        .contact-intro p { font-size: 0.95rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 35px; }
+        
+        .contact-info-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .ci-card { padding: 30px 24px; border-radius: 12px; border: 1px solid var(--card-border); background: var(--card-bg); transition: var(--transition-smooth); }
+        .ci-card:hover { border-color: var(--card-border-hover); box-shadow: var(--shadow-purple); }
+        .ci-card i { font-size: 1.6rem; color: var(--rose); margin-bottom: 15px; }
+        .ci-card h4 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .ci-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+        
+        .contact-form-card { padding: 45px; border-radius: 16px; border: 1px solid var(--card-border); background: var(--card-bg); }
+        .contact-form-card h3 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 30px; }
+        .cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .contact-form-card .btn { width: 100%; }
+        
+        /* Floating Labels */
+        .form-group { position: relative; margin-bottom: 24px; }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 18px 18px 8px; font-size: 0.9rem;
+            background: rgba(109,40,217,0.04); border: 1px solid rgba(109,40,217,0.15);
+            color: var(--text-primary); font-family: var(--font-body); border-radius: 8px;
+            transition: border-color 0.3s; outline: none;
+        }
+        .form-group input:focus, .form-group textarea:focus { border-color: var(--purple-light); }
+        .form-group label {
+            position: absolute; top: 14px; left: 18px; font-size: 0.8rem;
+            color: var(--text-muted); pointer-events: none;
+            transition: all 0.25s cubic-bezier(0.4,0,0.2,1); letter-spacing: 0.5px;
+        }
+        .form-group input:focus ~ label,
+        .form-group input:not(:placeholder-shown) ~ label,
+        .form-group textarea:focus ~ label,
+        .form-group textarea:not(:placeholder-shown) ~ label {
+            top: 4px; font-size: 0.6rem; color: var(--rose);
+            letter-spacing: 1.5px; text-transform: uppercase;
+        }
+        
+        /* Map Section */
+        .map-section { padding: 0; border-top: 1px solid rgba(109,40,217,0.1); }
+        .map-section iframe {
+            width: 100%; height: 420px; border: 0; display: block;
+            filter: grayscale(0.8) brightness(0.6) contrast(1.15) invert(0.9);
+            transition: filter 0.5s var(--ease-smooth);
+        }
+        .map-section iframe:hover { filter: grayscale(0.2) brightness(0.7) contrast(1.05); }
+        
+        /* Toast Notification */
+        .toast {
+            position: fixed; bottom: 30px; right: 30px;
+            padding: 16px 28px; background: rgba(10,25,47,0.95);
+            backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--rose-dark); border-radius: 10px;
+            color: var(--text-primary); font-size: 0.85rem; z-index: 1200;
+            display: flex; align-items: center; gap: 12px;
+            transform: translateY(150%); transition: transform 0.5s cubic-bezier(0.16,1,0.3,1);
+            box-shadow: var(--shadow-rose);
+        }
+        .toast.show { transform: translateY(0); }
+        .toast i { color: var(--rose); font-size: 1.1rem; }
+        
+        @media (max-width: 900px) {
+            .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+            .cf-row { grid-template-columns: 1fr; }
+            .contact-form-card { padding: 30px 20px; }
+            .contact-info-cards { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Splash Loader Screen -->
+    <div id="loader-screen">
+        <div class="loader-logo-wrap">
+            <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" class="lens-outer" />
+                <circle cx="50" cy="50" r="25" class="lens-inner" />
+                <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                <circle cx="60" cy="40" r="3" class="dot" />
+            </svg>
+            <div class="loader-brand">
+                AuroraFrame
+                <span class="loader-sub">Studios</span>
+            </div>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Floating Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" class="lens-outer" />
+                    <circle cx="50" cy="50" r="25" class="lens-inner" />
+                    <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                    <circle cx="60" cy="40" r="3" class="dot" />
+                </svg>
+                <div>
+                    <span class="logo-text">AuroraFrame</span>
+                    <span class="logo-sub">Studios</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="booking.html" class="btn btn-primary">Book Session</a>
+            </div>
+            <i class="fa-solid fa-bars menu-toggle" id="menu-toggle"></i>
+        </div>
+    </header>
+
+    <!-- Page Title Header -->
+    <section class="page-header" style="background-image:url('https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1920&q=80');">
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Contact</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact section -->
+    <section style="background:var(--bg-primary);">
+        <div class="grid-container">
+            <div class="contact-layout">
+
+                <!-- LEFT — Info -->
+                <div>
+                    <div class="contact-intro reveal">
+                        <span class="section-tag">Get in Touch</span>
+                        <h2 style="margin-top: 15px;">We'd Love to <span class="accent-text">Hear</span> From You</h2>
+                        <p>Have a question about our services, want to discuss a custom package, or just want to say hello? Reach out through any of the channels below or fill in the form — we respond within 24 hours.</p>
+                    </div>
+
+                    <div class="contact-info-cards">
+                        <div class="ci-card reveal">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h4>Studio Address</h4>
+                            <p style="margin-top: 5px;">301 Victoria House,<br>Bandra West, Mumbai,<br>Maharashtra 400050</p>
+                        </div>
+                        <div class="ci-card reveal">
+                            <i class="fa-solid fa-phone"></i>
+                            <h4>Phone</h4>
+                            <p style="margin-top: 5px;">+91 98765 43210<br>+91 98765 43211</p>
+                        </div>
+                        <div class="ci-card reveal">
+                            <i class="fa-solid fa-envelope"></i>
+                            <h4>Email</h4>
+                            <p style="margin-top: 5px;">info@auroraframestudios.com<br>bookings@auroraframestudios.com</p>
+                        </div>
+                        <div class="ci-card reveal">
+                            <i class="fa-solid fa-clock"></i>
+                            <h4>Studio Hours</h4>
+                            <p style="margin-top: 5px;">Tue–Sun: 10AM – 8PM<br>Monday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT — Form -->
+                <div class="contact-form-card glass-panel reveal">
+                    <h3>Send Us a Message</h3>
+                    <form id="contact-form" novalidate>
+                        <div class="cf-row">
+                            <div class="form-group">
+                                <input type="text" id="c-name" placeholder=" " required>
+                                <label for="c-name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="c-email" placeholder=" " required>
+                                <label for="c-email">Email Address</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="c-phone" placeholder=" ">
+                            <label for="c-phone">Phone Number (Optional)</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="c-subject" placeholder=" " required>
+                            <label for="c-subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="c-message" placeholder=" " rows="4" required></textarea>
+                            <label for="c-message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane" style="margin-right:10px;"></i>Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.3923!2d72.8258!3d19.0594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c99d8b9e6b7d%3A0x5b6aaf3c1234abcd!2sBandra%20West%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1600000000000" allowfullscreen loading="lazy"></iframe>
+    </section>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="contact-toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span>Message sent successfully! We'll reply within 24 hours.</span>
+    </div>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo" style="margin-bottom:22px;">
+                    <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" class="lens-outer" />
+                        <circle cx="50" cy="50" r="25" class="lens-inner" />
+                        <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                        <circle cx="60" cy="40" r="3" class="dot" />
+                    </svg>
+                    <div>
+                        <span class="logo-text">AuroraFrame</span>
+                        <span class="logo-sub">Studios</span>
+                    </div>
+                </a>
+                <p>A luxury photography &amp; cinematography studio based in Mumbai, India. Capturing moments with cinematic perfection since 2021.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html">Book Session</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="package-details.html?pkg=wedding">Wedding Photography</a></li>
+                    <li><a href="package-details.html?pkg=pre-wedding">Pre-Wedding Shoot</a></li>
+                    <li><a href="package-details.html?pkg=baby">Baby Shoot</a></li>
+                    <li><a href="package-details.html?pkg=fashion">Fashion Photography</a></li>
+                    <li><a href="package-details.html?pkg=drone">Drone Photography</a></li>
+                    <li><a href="package-details.html?pkg=corporate">Corporate Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-location-dot" style="color:var(--rose); margin-right:8px;"></i>Bandra West, Mumbai, MH</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-phone" style="color:var(--rose); margin-right:8px;"></i>+91 98765 43210</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-envelope" style="color:var(--rose); margin-right:8px;"></i>info@auroraframestudios.com</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-clock" style="color:var(--rose); margin-right:8px;"></i>Tue–Sun: 10AM – 8PM</li>
+                </ul>
+                <form class="newsletter-form" style="margin-top:25px;">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuroraFrame Studios. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="admin.html" style="color:var(--text-muted);">Admin</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="back-to-top"><i class="fa-solid fa-arrow-up"></i></div>
+    
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Contact form submit
+        document.getElementById('contact-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const fields = this.querySelectorAll('[required]');
+            let valid = true;
+            fields.forEach(f => {
+                if (!f.value.trim()) {
+                    f.style.borderColor = '#ef4444';
+                    valid = false;
+                    setTimeout(() => f.style.borderColor = '', 2000);
+                }
+            });
+            if (!valid) return;
+
+            const name = document.getElementById('c-name').value.trim();
+            const email = document.getElementById('c-email').value.trim();
+            const phone = document.getElementById('c-phone').value.trim();
+            const subject = document.getElementById('c-subject').value.trim();
+            const message = document.getElementById('c-message').value.trim();
+
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalBtnHTML = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin" style="margin-right:10px;"></i>Sending...';
+
+            try {
+                // Submit to Database API
+                const apiRes = await fetch('/api/contact', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, phone, subject, message })
+                });
+                
+                if (!apiRes.ok) throw new Error('API saving failed');
+                
+                // EmailJS integration
+                try {
+                    if (typeof emailjs !== 'undefined') {
+                        await emailjs.send(
+                            'service_auroraframe',
+                            'template_contact',
+                            { name, email, phone, subject, message },
+                            'YOUR_PUBLIC_KEY'
+                        );
+                    }
+                } catch (ejsErr) {
+                    console.error("EmailJS Error:", ejsErr);
+                }
+
+                // Show success toast
+                if (typeof showToast !== 'undefined') {
+                    showToast("Message sent successfully! We'll reply within 24 hours.", "success");
+                } else {
+                    const toast = document.getElementById('contact-toast');
+                    if(toast) {
+                        toast.classList.add('show');
+                        setTimeout(() => toast.classList.remove('show'), 4000);
+                    }
+                }
+                this.reset();
+            } catch (err) {
+                console.error("Backend contact save failed, trying localStorage fallback:", err);
+                // Offline fallback
+                const localMsg = {
+                    id: Date.now(),
+                    name,
+                    email,
+                    phone: phone || "N/A",
+                    subject,
+                    message,
+                    created_at: new Date().toISOString().replace('T', ' ').substring(0, 19)
+                };
+                
+                try {
+                    let localContacts = localStorage.getItem("auroraframe_contacts");
+                    let contacts = localContacts ? JSON.parse(localContacts) : [];
+                    contacts.unshift(localMsg);
+                    localStorage.setItem("auroraframe_contacts", JSON.stringify(contacts));
+                } catch (e) {
+                    console.error("Local storage contact save failed:", e);
+                }
+
+                // EmailJS integration (fallback)
+                try {
+                    if (typeof emailjs !== 'undefined') {
+                        emailjs.send(
+                            'service_auroraframe',
+                            'template_contact',
+                            { name, email, phone, subject, message },
+                            'YOUR_PUBLIC_KEY'
+                        );
+                    }
+                } catch (ejsErr) {
+                    console.error("EmailJS Error:", ejsErr);
+                }
+
+                if (typeof showToast !== 'undefined') {
+                    showToast("Message sent successfully! (Offline Mode)", "success");
+                } else {
+                    const toast = document.getElementById('contact-toast');
+                    if(toast) {
+                        toast.classList.add('show');
+                        setTimeout(() => toast.classList.remove('show'), 4000);
+                    }
+                }
+                this.reset();
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnHTML;
+            }
+        });
+    </script>
+</body>
+</html>

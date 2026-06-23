@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Session | AuroraFrame Studios</title>
+    <meta name="description" content="Book your premium photography session with AuroraFrame Studios. Choose from wedding, pre-wedding, baby shoot, fashion, and more.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Premium Design System stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Splash Loader Screen -->
+    <div id="loader-screen">
+        <div class="loader-logo-wrap">
+            <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" class="lens-outer" />
+                <circle cx="50" cy="50" r="25" class="lens-inner" />
+                <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                <circle cx="60" cy="40" r="3" class="dot" />
+            </svg>
+            <div class="loader-brand">
+                AuroraFrame
+                <span class="loader-sub">Studios</span>
+            </div>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Floating Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" class="lens-outer" />
+                    <circle cx="50" cy="50" r="25" class="lens-inner" />
+                    <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                    <circle cx="60" cy="40" r="3" class="dot" />
+                </svg>
+                <div>
+                    <span class="logo-text">AuroraFrame</span>
+                    <span class="logo-sub">Studios</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="booking.html" class="btn btn-primary">Book Session</a>
+            </div>
+            <i class="fa-solid fa-bars menu-toggle" id="menu-toggle"></i>
+        </div>
+    </header>
+
+    <!-- Page Title Header -->
+    <section class="page-header" style="background-image:url('https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1920&q=80');">
+        <div class="page-header-content">
+            <h1>Book a Session</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Booking</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section style="background:var(--bg-primary);">
+        <div class="grid-container">
+            <div class="booking-layout">
+
+                <!-- LEFT — Multi-Step Form -->
+                <div class="booking-form-area">
+
+                    <!-- Stepper -->
+                    <div class="stepper" id="stepper">
+                        <div class="step-item active" data-step="1">
+                            <div class="step-circle">1</div>
+                            <div class="step-label">Your Details</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item" data-step="2">
+                            <div class="step-circle">2</div>
+                            <div class="step-label">Session Info</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item" data-step="3">
+                            <div class="step-circle">3</div>
+                            <div class="step-label">Review &amp; Confirm</div>
+                        </div>
+                    </div>
+
+                    <form id="booking-form" novalidate>
+
+                        <!-- STEP 1: Personal Details -->
+                        <div class="form-panel active" id="step-1">
+                            <div class="section-header" style="text-align:left; margin-bottom:35px;">
+                                <span class="section-tag">Step 1</span>
+                                <h2 style="font-size:1.6rem; margin-top: 10px;">Personal Details</h2>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="b-name" placeholder=" " required>
+                                    <label for="b-name">Full Name</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="b-email" placeholder=" " required>
+                                    <label for="b-email">Email Address</label>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="tel" id="b-phone" placeholder=" " required>
+                                    <label for="b-phone">Phone Number</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="b-city" placeholder=" ">
+                                    <label for="b-city">City</label>
+                                </div>
+                            </div>
+                            <div class="form-actions">
+                                <div></div>
+                                <button type="button" class="btn btn-primary step-next" data-next="2"><i class="fa-solid fa-arrow-right" style="margin-right:8px;"></i>Next Step</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 2: Session Details -->
+                        <div class="form-panel" id="step-2">
+                            <div class="section-header" style="text-align:left; margin-bottom:35px;">
+                                <span class="section-tag">Step 2</span>
+                                <h2 style="font-size:1.6rem; margin-top: 10px;">Session Details</h2>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <select id="b-service" required>
+                                        <option value="" disabled selected> </option>
+                                        <option value="wedding">Wedding Photography — ₹25,999</option>
+                                        <option value="pre-wedding">Pre-Wedding — ₹14,999</option>
+                                        <option value="engagement">Engagement — ₹10,999</option>
+                                        <option value="birthday">Birthday Events — ₹7,999</option>
+                                        <option value="baby">Baby Shoot — ₹5,999</option>
+                                        <option value="maternity">Maternity — ₹8,999</option>
+                                        <option value="fashion">Fashion Photography — ₹12,999</option>
+                                        <option value="corporate">Corporate Events — ₹11,999</option>
+                                        <option value="drone">Drone Photography — ₹6,999</option>
+                                        <option value="videography">Videography — ₹9,999</option>
+                                    </select>
+                                    <label for="b-service">Select Service</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="date" id="b-date" placeholder=" " required>
+                                    <label for="b-date">Preferred Date</label>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="time" id="b-time" placeholder=" ">
+                                    <label for="b-time">Preferred Time</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="b-venue" placeholder=" ">
+                                    <label for="b-venue">Venue / Location</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="b-notes" placeholder=" " rows="3"></textarea>
+                                <label for="b-notes">Special Requests / Notes</label>
+                            </div>
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary step-prev" data-prev="1"><i class="fa-solid fa-arrow-left" style="margin-right:8px;"></i>Back</button>
+                                <button type="button" class="btn btn-primary step-next" data-next="3"><i class="fa-solid fa-eye" style="margin-right:8px;"></i>Review Booking</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3: Review & Confirm -->
+                        <div class="form-panel" id="step-3">
+                            <div class="section-header" style="text-align:left; margin-bottom:35px;">
+                                <span class="section-tag">Step 3</span>
+                                <h2 style="font-size:1.6rem; margin-top: 10px;">Review &amp; Confirm</h2>
+                                <p style="font-size:0.9rem; margin-top:10px;">Please verify all details before submitting your booking request.</p>
+                            </div>
+                            <div style="padding:35px 30px; border:1px solid var(--card-border); border-radius: 12px; background:var(--card-bg); margin-bottom:30px;">
+                                <table class="review-table">
+                                    <tr><td>Full Name</td><td id="rev-name">—</td></tr>
+                                    <tr><td>Email</td><td id="rev-email">—</td></tr>
+                                    <tr><td>Phone</td><td id="rev-phone">—</td></tr>
+                                    <tr><td>City</td><td id="rev-city">—</td></tr>
+                                    <tr><td>Service</td><td id="rev-service">—</td></tr>
+                                    <tr><td>Date</td><td id="rev-date">—</td></tr>
+                                    <tr><td>Time</td><td id="rev-time">—</td></tr>
+                                    <tr><td>Venue</td><td id="rev-venue">—</td></tr>
+                                    <tr><td>Notes</td><td id="rev-notes">—</td></tr>
+                                    <tr class="review-price-row">
+                                        <td>Package Price</td>
+                                        <td><span class="review-price" id="rev-price">—</span></td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary step-prev" data-prev="2"><i class="fa-solid fa-arrow-left" style="margin-right:8px;"></i>Back</button>
+                                <button type="submit" class="btn btn-primary" id="confirm-booking"><i class="fa-solid fa-paper-plane" style="margin-right:8px;"></i>Confirm Booking</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Success State -->
+                    <div class="booking-success" id="booking-success" style="border-radius:14px;">
+                        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+                        <h2>Booking <span class="rose-text">Confirmed!</span></h2>
+                        <div class="booking-ref" id="booking-ref">REF: AF-000000</div>
+                        <p style="margin: 15px auto 25px;">Thank you! Your booking request has been submitted successfully. Our team will contact you within 24 hours to confirm the details.</p>
+                        <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+                            <a href="index.html" class="btn btn-secondary">Back to Home</a>
+                            <a href="services.html" class="btn btn-primary">Explore Services</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT — Sidebar -->
+                <div class="booking-sidebar">
+                    <div class="sidebar-card glass-panel" style="border-radius: 12px;">
+                        <h3><i class="fa-solid fa-circle-info" style="color:var(--rose);"></i>How It Works</h3>
+                        <div class="sidebar-info-row">
+                            <i class="fa-solid fa-1"></i>
+                            <div>
+                                <span>Fill Details</span>
+                                <p>Provide your personal information and contact details.</p>
+                            </div>
+                        </div>
+                        <div class="sidebar-info-row">
+                            <i class="fa-solid fa-2"></i>
+                            <div>
+                                <span>Choose Service</span>
+                                <p>Select your desired photography package and preferred date.</p>
+                            </div>
+                        </div>
+                        <div class="sidebar-info-row">
+                            <i class="fa-solid fa-3"></i>
+                            <div>
+                                <span>Review &amp; Book</span>
+                                <p>Review your summary and confirm the booking. Our team will reach out!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card glass-panel" style="border-radius: 12px;">
+                        <h3><i class="fa-solid fa-headset" style="color:var(--rose);"></i>Need Help?</h3>
+                        <div class="sidebar-info-row">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span>Call Us</span>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="sidebar-info-row">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p>info@auroraframestudios.com</p>
+                            </div>
+                        </div>
+                        <div class="sidebar-info-row">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <span>WhatsApp</span>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card glass-panel" style="text-align:center; border-radius: 12px;">
+                        <i class="fa-solid fa-shield-halved" style="font-size:2rem; color:var(--rose); margin-bottom:14px; display:block;"></i>
+                        <h3 style="font-size:0.9rem; letter-spacing:1px;">100% Secure Booking</h3>
+                        <p style="font-size:0.8rem; color:var(--text-muted); margin:0;">No advance payment needed. Pay only after confirmation call.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo" style="margin-bottom:22px;">
+                    <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" class="lens-outer" />
+                        <circle cx="50" cy="50" r="25" class="lens-inner" />
+                        <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                        <circle cx="60" cy="40" r="3" class="dot" />
+                    </svg>
+                    <div>
+                        <span class="logo-text">AuroraFrame</span>
+                        <span class="logo-sub">Studios</span>
+                    </div>
+                </a>
+                <p>A luxury photography &amp; cinematography studio based in Mumbai, India. Capturing moments with cinematic perfection since 2021.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html">Book Session</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="package-details.html?pkg=wedding">Wedding Photography</a></li>
+                    <li><a href="package-details.html?pkg=pre-wedding">Pre-Wedding Shoot</a></li>
+                    <li><a href="package-details.html?pkg=baby">Baby Shoot</a></li>
+                    <li><a href="package-details.html?pkg=fashion">Fashion Photography</a></li>
+                    <li><a href="package-details.html?pkg=drone">Drone Photography</a></li>
+                    <li><a href="package-details.html?pkg=corporate">Corporate Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-location-dot" style="color:var(--rose); margin-right:8px;"></i>Bandra West, Mumbai, MH</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-phone" style="color:var(--rose); margin-right:8px;"></i>+91 98765 43210</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-envelope" style="color:var(--rose); margin-right:8px;"></i>info@auroraframestudios.com</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-clock" style="color:var(--rose); margin-right:8px;"></i>Tue–Sun: 10AM – 8PM</li>
+                </ul>
+                <form class="newsletter-form" style="margin-top:25px;">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuroraFrame Studios. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="admin.html" style="color:var(--text-muted);">Admin</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="back-to-top"><i class="fa-solid fa-arrow-up"></i></div>
+    
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // ─── BOOKING MULTI-STEP LOGIC ───
+        const PRICES = {
+            'wedding': '₹25,999', 'pre-wedding': '₹14,999', 'engagement': '₹10,999',
+            'birthday': '₹7,999', 'baby': '₹5,999', 'maternity': '₹8,999',
+            'fashion': '₹12,999', 'corporate': '₹11,999', 'drone': '₹6,999', 'videography': '₹9,999'
+        };
+        const SERVICE_NAMES = {
+            'wedding': 'Wedding Photography', 'pre-wedding': 'Pre-Wedding Photography',
+            'engagement': 'Engagement Photography', 'birthday': 'Birthday Events',
+            'baby': 'Baby Shoot', 'maternity': 'Maternity Photography',
+            'fashion': 'Fashion Photography', 'corporate': 'Corporate Events',
+            'drone': 'Drone Photography', 'videography': 'Videography'
+        };
+
+        function goToStep(num) {
+            document.querySelectorAll('.form-panel').forEach(p => p.classList.remove('active'));
+            document.getElementById('step-' + num).classList.add('active');
+            document.querySelectorAll('.step-item').forEach(s => {
+                const sn = parseInt(s.dataset.step);
+                s.classList.remove('active', 'completed');
+                if (sn === num) s.classList.add('active');
+                else if (sn < num) s.classList.add('completed');
+            });
+            // populate review on step 3
+            if (num === 3) populateReview();
+        }
+
+        function populateReview() {
+            const svc = document.getElementById('b-service').value;
+            document.getElementById('rev-name').textContent = document.getElementById('b-name').value || '—';
+            document.getElementById('rev-email').textContent = document.getElementById('b-email').value || '—';
+            document.getElementById('rev-phone').textContent = document.getElementById('b-phone').value || '—';
+            document.getElementById('rev-city').textContent = document.getElementById('b-city').value || '—';
+            document.getElementById('rev-service').textContent = SERVICE_NAMES[svc] || '—';
+            document.getElementById('rev-date').textContent = document.getElementById('b-date').value || '—';
+            document.getElementById('rev-time').textContent = document.getElementById('b-time').value || '—';
+            document.getElementById('rev-venue').textContent = document.getElementById('b-venue').value || '—';
+            document.getElementById('rev-notes').textContent = document.getElementById('b-notes').value || '—';
+            document.getElementById('rev-price').textContent = PRICES[svc] || '—';
+        }
+
+        // Next / Prev buttons
+        document.querySelectorAll('.step-next').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const next = parseInt(btn.dataset.next);
+                // Validate current step
+                const currentPanel = btn.closest('.form-panel');
+                const requiredFields = currentPanel.querySelectorAll('[required]');
+                let valid = true;
+                requiredFields.forEach(f => {
+                    if (!f.value.trim()) {
+                        f.style.borderColor = '#e74c3c';
+                        valid = false;
+                        setTimeout(() => f.style.borderColor = '', 2000);
+                    }
+                });
+                if (valid) goToStep(next);
+            });
+        });
+        document.querySelectorAll('.step-prev').forEach(btn => {
+            btn.addEventListener('click', () => goToStep(parseInt(btn.dataset.prev)));
+        });
+
+        // Pre-fill service from URL param
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('pkg')) {
+            document.getElementById('b-service').value = urlParams.get('pkg');
+        }
+
+        // Form Submission
+        document.getElementById('booking-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const svc = document.getElementById('b-service').value;
+            const payload = {
+                name: document.getElementById('b-name').value,
+                phone: document.getElementById('b-phone').value,
+                email: document.getElementById('b-email').value,
+                event_type: SERVICE_NAMES[svc],
+                event_date: document.getElementById('b-date').value,
+                location: document.getElementById('b-venue').value || document.getElementById('b-city').value,
+                package: SERVICE_NAMES[svc] + ' — ' + PRICES[svc],
+                guests: 0,
+                requirements: document.getElementById('b-notes').value
+            };
+            try {
+                const res = await fetch('/api/bookings', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+                if (data.success) {
+                    document.getElementById('booking-ref').textContent = 'REF: ' + data.ref_id;
+                    document.querySelector('.booking-form-area').querySelectorAll('.stepper, .form-panel').forEach(el => el.style.display = 'none');
+                    document.getElementById('booking-success').classList.add('show');
+                    
+                    // EmailJS integration
+                    try {
+                        if (typeof emailjs !== 'undefined') {
+                            emailjs.send(
+                                'service_auroraframe',
+                                'template_booking',
+                                {
+                                    ref_id: data.ref_id,
+                                    name: payload.name,
+                                    phone: payload.phone,
+                                    email: payload.email,
+                                    event_type: payload.event_type,
+                                    event_date: payload.event_date,
+                                    location: payload.location,
+                                    package: payload.package,
+                                    requirements: payload.requirements
+                                },
+                                'YOUR_PUBLIC_KEY'
+                            );
+                        }
+                    } catch (ejsErr) {
+                        console.error("EmailJS Error:", ejsErr);
+                    }
+                } else {
+                    if (typeof showToast !== 'undefined') {
+                        showToast(data.error || 'Something went wrong. Please try again.', 'error');
+                    } else {
+                        alert(data.error || 'Something went wrong. Please try again.');
+                    }
+                }
+            } catch (err) {
+                // Offline fallback
+                const randRef = 'AF-' + new Date().toISOString().slice(0, 10).replace(/-/g, '') + '-' + String(Math.floor(1000 + Math.random() * 9000));
+                
+                // Store in localStorage
+                const localBooking = {
+                    ref_id: randRef,
+                    name: payload.name,
+                    phone: payload.phone,
+                    email: payload.email,
+                    event_type: payload.event_type,
+                    event_date: payload.event_date,
+                    location: payload.location,
+                    package: payload.package,
+                    guests: 0,
+                    requirements: payload.requirements,
+                    status: 'Pending',
+                    created_at: new Date().toISOString().replace('T', ' ').substring(0, 19)
+                };
+                
+                try {
+                    let localBookings = localStorage.getItem("auroraframe_bookings");
+                    let bookings = localBookings ? JSON.parse(localBookings) : [];
+                    bookings.unshift(localBooking);
+                    localStorage.setItem("auroraframe_bookings", JSON.stringify(bookings));
+                } catch (e) {
+                    console.error("Local storage booking save failed:", e);
+                }
+
+                document.getElementById('booking-ref').textContent = 'REF: ' + randRef;
+                document.querySelector('.booking-form-area').querySelectorAll('.stepper, .form-panel').forEach(el => el.style.display = 'none');
+                document.getElementById('booking-success').classList.add('show');
+                
+                if (typeof showToast !== 'undefined') {
+                    showToast("Booking confirmed successfully! (Offline Mode)", "success");
+                }
+                
+                // EmailJS integration (fallback)
+                try {
+                    if (typeof emailjs !== 'undefined') {
+                        emailjs.send(
+                            'service_auroraframe',
+                            'template_booking',
+                            {
+                                ref_id: randRef,
+                                name: payload.name,
+                                phone: payload.phone,
+                                email: payload.email,
+                                event_type: payload.event_type,
+                                event_date: payload.event_date,
+                                location: payload.location,
+                                package: payload.package,
+                                requirements: payload.requirements
+                            },
+                            'YOUR_PUBLIC_KEY'
+                        );
+                    }
+                } catch (ejsErr) {
+                    console.error("EmailJS Error:", ejsErr);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

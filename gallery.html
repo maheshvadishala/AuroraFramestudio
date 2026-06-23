@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | AuroraFrame Studios</title>
+    <meta name="description" content="Browse AuroraFrame Studios' premium photography gallery — weddings, pre-weddings, fashion, baby, birthday, corporate events and drone aerial shots.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Premium Design System stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Splash Loader Screen -->
+    <div id="loader-screen">
+        <div class="loader-logo-wrap">
+            <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" class="lens-outer" />
+                <circle cx="50" cy="50" r="25" class="lens-inner" />
+                <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                <circle cx="60" cy="40" r="3" class="dot" />
+            </svg>
+            <div class="loader-brand">
+                AuroraFrame
+                <span class="loader-sub">Studios</span>
+            </div>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Floating Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" class="lens-outer" />
+                    <circle cx="50" cy="50" r="25" class="lens-inner" />
+                    <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                    <circle cx="60" cy="40" r="3" class="dot" />
+                </svg>
+                <div>
+                    <span class="logo-text">AuroraFrame</span>
+                    <span class="logo-sub">Studios</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="booking.html" class="btn btn-primary">Book Session</a>
+            </div>
+            <i class="fa-solid fa-bars menu-toggle" id="menu-toggle"></i>
+        </div>
+    </header>
+
+    <!-- Page Title Header -->
+    <section class="page-header" style="background-image:url('https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=1920&q=80');">
+        <div class="page-header-content">
+            <h1>Our Gallery</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Gallery</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section style="padding: 100px 0 120px; background: var(--bg-primary);">
+        <div class="grid-container">
+            <!-- Filter Tabs -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="pre-wedding">Pre-Wedding</button>
+                <button class="filter-btn" data-filter="baby">Baby</button>
+                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                <button class="filter-btn" data-filter="birthday">Birthday</button>
+                <button class="filter-btn" data-filter="corporate">Corporate</button>
+                <button class="filter-btn" data-filter="drone">Drone</button>
+            </div>
+
+            <!-- Masonry Grid -->
+            <div class="gallery-masonry" id="gallery-grid">
+
+                <div class="gallery-item" data-cat="wedding" data-title="Wedding Ceremony" data-img="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Wedding Ceremony">
+                    <div class="gallery-overlay"><h4>Wedding Ceremony</h4><span>Wedding</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="fashion" data-title="Fashion Editorial" data-img="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80" alt="Fashion Editorial">
+                    <div class="gallery-overlay"><h4>Fashion Editorial</h4><span>Fashion</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="baby" data-title="Newborn Portrait" data-img="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=700&q=80" alt="Newborn Portrait">
+                    <div class="gallery-overlay"><h4>Newborn Portrait</h4><span>Baby</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="pre-wedding" data-title="Couples in Love" data-img="https://images.unsplash.com/photo-1519225495810-7512c696505a?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1519225495810-7512c696505a?auto=format&fit=crop&w=700&q=80" alt="Pre-Wedding">
+                    <div class="gallery-overlay"><h4>Couples in Love</h4><span>Pre-Wedding</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="birthday" data-title="Birthday Celebration" data-img="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80" alt="Birthday Party">
+                    <div class="gallery-overlay"><h4>Birthday Celebration</h4><span>Birthday</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="corporate" data-title="Product Launch" data-img="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=700&q=80" alt="Corporate Event">
+                    <div class="gallery-overlay"><h4>Product Launch</h4><span>Corporate</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="wedding" data-title="Bridal Portrait" data-img="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=700&q=80" alt="Bridal Portrait">
+                    <div class="gallery-overlay"><h4>Bridal Portrait</h4><span>Wedding</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="drone" data-title="Aerial Landscape" data-img="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=700&q=80" alt="Drone Shot">
+                    <div class="gallery-overlay"><h4>Aerial Landscape</h4><span>Drone</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="fashion" data-title="Studio Glam" data-img="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80" alt="Studio Fashion">
+                    <div class="gallery-overlay"><h4>Studio Glam</h4><span>Fashion</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="pre-wedding" data-title="Sunset Romance" data-img="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=700&q=80" alt="Sunset Romance">
+                    <div class="gallery-overlay"><h4>Sunset Romance</h4><span>Pre-Wedding</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="baby" data-title="Sweet Slumber" data-img="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=700&q=80" alt="Baby Sleeping">
+                    <div class="gallery-overlay"><h4>Sweet Slumber</h4><span>Baby</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="wedding" data-title="First Dance" data-img="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=700&q=80" alt="First Dance">
+                    <div class="gallery-overlay"><h4>First Dance</h4><span>Wedding</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="corporate" data-title="Gala Dinner" data-img="https://images.unsplash.com/photo-1545987796-200677ee1011?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1545987796-200677ee1011?auto=format&fit=crop&w=700&q=80" alt="Gala Dinner">
+                    <div class="gallery-overlay"><h4>Gala Dinner</h4><span>Corporate</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="drone" data-title="Coastal Aerial" data-img="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?auto=format&fit=crop&w=700&q=80" alt="Coastal Aerial">
+                    <div class="gallery-overlay"><h4>Coastal Aerial</h4><span>Drone</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="birthday" data-title="Party Vibes" data-img="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=700&q=80" alt="Party Vibes">
+                    <div class="gallery-overlay"><h4>Party Vibes</h4><span>Birthday</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+                <div class="gallery-item" data-cat="fashion" data-title="Street Style" data-img="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Street Style">
+                    <div class="gallery-overlay"><h4>Street Style</h4><span>Fashion</span></div>
+                    <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <i class="fa-solid fa-xmark lightbox-close" id="lightbox-close"></i>
+            <div class="lightbox-nav">
+                <div class="lightbox-btn" id="lb-prev"><i class="fa-solid fa-chevron-left"></i></div>
+                <div class="lightbox-btn" id="lb-next"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+            <img class="lightbox-img" id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo" style="margin-bottom:22px;">
+                    <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" class="lens-outer" />
+                        <circle cx="50" cy="50" r="25" class="lens-inner" />
+                        <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                        <circle cx="60" cy="40" r="3" class="dot" />
+                    </svg>
+                    <div>
+                        <span class="logo-text">AuroraFrame</span>
+                        <span class="logo-sub">Studios</span>
+                    </div>
+                </a>
+                <p>A luxury photography &amp; cinematography studio based in Mumbai, India. Capturing moments with cinematic perfection since 2021.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html">Book Session</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="package-details.html?pkg=wedding">Wedding Photography</a></li>
+                    <li><a href="package-details.html?pkg=pre-wedding">Pre-Wedding Shoot</a></li>
+                    <li><a href="package-details.html?pkg=baby">Baby Shoot</a></li>
+                    <li><a href="package-details.html?pkg=fashion">Fashion Photography</a></li>
+                    <li><a href="package-details.html?pkg=drone">Drone Photography</a></li>
+                    <li><a href="package-details.html?pkg=corporate">Corporate Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-location-dot" style="color:var(--rose); margin-right:8px;"></i>Bandra West, Mumbai, MH</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-phone" style="color:var(--rose); margin-right:8px;"></i>+91 98765 43210</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-envelope" style="color:var(--rose); margin-right:8px;"></i>info@auroraframestudios.com</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-clock" style="color:var(--rose); margin-right:8px;"></i>Tue–Sun: 10AM – 8PM</li>
+                </ul>
+                <form class="newsletter-form" style="margin-top:25px;">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuroraFrame Studios. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="admin.html" style="color:var(--text-muted);">Admin</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="back-to-top"><i class="fa-solid fa-arrow-up"></i></div>
+    <script src="js/main.js"></script>
+    <script>
+        // Gallery Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                galleryItems.forEach(item => {
+                    item.classList.toggle('hidden', filter !== 'all' && item.dataset.cat !== filter);
+                });
+            });
+        });
+
+        // Lightbox
+        let currentIndex = 0;
+        const visibleItems = () => [...galleryItems].filter(i => !i.classList.contains('hidden'));
+        const openLightbox = (index) => {
+            currentIndex = index;
+            const items = visibleItems();
+            if (!items[index]) return;
+            document.getElementById('lightbox-img').src = items[index].dataset.img;
+            document.getElementById('lightbox-caption').textContent = items[index].dataset.title;
+            document.getElementById('lightbox').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        };
+        galleryItems.forEach((item, i) => {
+            item.addEventListener('click', () => {
+                const vi = visibleItems();
+                openLightbox(vi.indexOf(item));
+            });
+        });
+        document.getElementById('lightbox-close').addEventListener('click', () => {
+            document.getElementById('lightbox').classList.remove('open');
+            document.body.style.overflow = '';
+        });
+        document.getElementById('lb-prev').addEventListener('click', () => {
+            const vi = visibleItems();
+            openLightbox((currentIndex - 1 + vi.length) % vi.length);
+        });
+        document.getElementById('lb-next').addEventListener('click', () => {
+            const vi = visibleItems();
+            openLightbox((currentIndex + 1) % vi.length);
+        });
+        document.getElementById('lightbox').addEventListener('click', e => {
+            if (e.target === document.getElementById('lightbox')) {
+                document.getElementById('lightbox').classList.remove('open');
+                document.body.style.overflow = '';
+            }
+        });
+        document.addEventListener('keydown', e => {
+            if (!document.getElementById('lightbox').classList.contains('open')) return;
+            if (e.key === 'ArrowLeft') document.getElementById('lb-prev').click();
+            if (e.key === 'ArrowRight') document.getElementById('lb-next').click();
+            if (e.key === 'Escape') document.getElementById('lightbox-close').click();
+        });
+    </script>
+</body>
+</html>

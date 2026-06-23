@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | AuroraFrame Studios</title>
+    <meta name="description" content="Learn about AuroraFrame Studios — our story, philosophy, team of award-winning photographers, and our passion for cinematic storytelling.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Premium Design System stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Splash Loader Screen -->
+    <div id="loader-screen">
+        <div class="loader-logo-wrap">
+            <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" class="lens-outer" />
+                <circle cx="50" cy="50" r="25" class="lens-inner" />
+                <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                <circle cx="60" cy="40" r="3" class="dot" />
+            </svg>
+            <div class="loader-brand">
+                AuroraFrame
+                <span class="loader-sub">Studios</span>
+            </div>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Floating Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" class="lens-outer" />
+                    <circle cx="50" cy="50" r="25" class="lens-inner" />
+                    <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                    <circle cx="60" cy="40" r="3" class="dot" />
+                </svg>
+                <div>
+                    <span class="logo-text">AuroraFrame</span>
+                    <span class="logo-sub">Studios</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="booking.html" class="btn btn-primary">Book Session</a>
+            </div>
+            <i class="fa-solid fa-bars menu-toggle" id="menu-toggle"></i>
+        </div>
+    </header>
+
+    <!-- Page Title Header -->
+    <section class="page-header" style="background-image:url('https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1920&q=80');">
+        <div class="page-header-content">
+            <h1>Our Story</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">About</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ── STORY SECTION ── -->
+    <section style="background:var(--bg-primary);">
+        <div class="grid-container">
+            <div class="about-story">
+                <div class="story-image-stack">
+                    <img class="story-img-main" src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=80" alt="Photography Studio">
+                    <img class="story-img-accent" src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=450&q=80" alt="Camera lens">
+                    <div class="story-badge">
+                        <i class="fa-solid fa-trophy"></i>
+                        <div class="badge-num">50+</div>
+                        <span>Awards Won</span>
+                    </div>
+                </div>
+                <div class="story-text reveal">
+                    <span class="section-tag">Our Story</span>
+                    <h2 style="margin-top: 15px;">Born from a <span class="accent-text">Passion</span> for Perfection</h2>
+                    <p>AuroraFrame Studios was founded in 2019 by Arjun Sharma, a photojournalist turned storyteller, with one belief: every frame should speak a thousand words without uttering a single one.</p>
+                    <p>Over five years, we've grown from a one-man studio into a full creative team of 12 artists — photographers, cinematographers, and post-production specialists — covering the length and breadth of India with our signature cinematic style.</p>
+                    <div class="story-values">
+                        <div class="story-val">
+                            <i class="fa-solid fa-eye"></i>
+                            <h4>Artistic Vision</h4>
+                            <p>Every session begins with understanding your story, emotion, and aesthetic.</p>
+                        </div>
+                        <div class="story-val">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h4>Uncompromised Quality</h4>
+                            <p>Sony & Nikon pro-grade equipment, RAW processing, and elite retouching standards.</p>
+                        </div>
+                        <div class="story-val">
+                            <i class="fa-solid fa-handshake"></i>
+                            <h4>Client-First</h4>
+                            <p>Dedicated concierge service from booking through final delivery.</p>
+                        </div>
+                        <div class="story-val">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <h4>Timeless Results</h4>
+                            <p>Images and films that transcend trends — forever heirloom quality.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── STATS SECTION ── -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-card glass-panel reveal">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-card glass-panel reveal">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Events Covered</div>
+            </div>
+            <div class="stat-card glass-panel reveal">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card glass-panel reveal">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Awards Won</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── WHY CHOOSE US SECTION ── -->
+    <section style="padding: 110px 0; background: var(--bg-secondary);">
+        <div class="grid-container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Edge</span>
+                <h2>Why Choose AuroraFrame</h2>
+                <p>The difference is in the details — from gear to delivery, we exceed expectations at every stage.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card glass-panel reveal">
+                    <i class="fa-solid fa-camera-retro"></i>
+                    <h3>Pro-Grade Equipment</h3>
+                    <p>Sony A7 IV, Nikon Z9, L-mount primes, and Arri lights — the finest tools for the finest moments.</p>
+                </div>
+                <div class="why-card glass-panel reveal">
+                    <i class="fa-solid fa-film"></i>
+                    <h3>Cinematic Storytelling</h3>
+                    <p>Our films are colour-graded in DaVinci Resolve with cinema-tone LUTs, scored with licensed soundtracks.</p>
+                </div>
+                <div class="why-card glass-panel reveal">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <h3>Quick Turnaround</h3>
+                    <p>Online gallery within 7 days; full cinematic film within 21 working days — guaranteed.</p>
+                </div>
+                <div class="why-card glass-panel reveal">
+                    <i class="fa-solid fa-box-open"></i>
+                    <h3>Luxury Deliverables</h3>
+                    <p>Italian leather flush-mount albums, 4K USB drives, and lifetime cloud archive access included.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TEAM SECTION ── -->
+    <section style="padding: 110px 0; background: var(--bg-primary);">
+        <div class="grid-container">
+            <div class="section-header reveal">
+                <span class="section-tag">The Visionaries</span>
+                <h2>Meet Our Team</h2>
+                <p>A collective of passionate artists who live and breathe visual storytelling.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-card-img">
+                        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=500&q=80" alt="Arjun Sharma">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Arjun Sharma</h3>
+                        <span class="role">Founder & Lead Photographer</span>
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-card-img">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Priya Kapoor">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Priya Kapoor</h3>
+                        <span class="role">Cinematic Director</span>
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-card-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Rahul Mehta">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Rahul Mehta</h3>
+                        <span class="role">Senior Photographer</span>
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-card-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80" alt="Neha Joshi">
+                    </div>
+                    <div class="team-card-body">
+                        <h3>Neha Joshi</h3>
+                        <span class="role">Post-Production Lead</span>
+                        <div class="team-social">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-behance"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── AWARDS SECTION ── -->
+    <section style="padding: 110px 0; background: var(--bg-secondary);">
+        <div class="grid-container">
+            <div class="section-header reveal">
+                <span class="section-tag">Recognition</span>
+                <h2>Awards &amp; Honours</h2>
+            </div>
+            <div class="awards-grid">
+                <div class="award-card glass-panel reveal">
+                    <div class="award-year">2025</div>
+                    <i class="fa-solid fa-trophy"></i>
+                    <h4>Best Wedding Studio</h4>
+                    <p>National Photography Awards, Mumbai Chapter</p>
+                </div>
+                <div class="award-card glass-panel reveal">
+                    <div class="award-year">2025</div>
+                    <i class="fa-solid fa-medal"></i>
+                    <h4>Top Cinematic Studio</h4>
+                    <p>WeddingWire Couples' Choice Award</p>
+                </div>
+                <div class="award-card glass-panel reveal">
+                    <div class="award-year">2024</div>
+                    <i class="fa-solid fa-star"></i>
+                    <h4>Excellence in Fashion</h4>
+                    <p>Vogue India Talent Recognition</p>
+                </div>
+                <div class="award-card glass-panel reveal">
+                    <div class="award-year">2024</div>
+                    <i class="fa-solid fa-crown"></i>
+                    <h4>Best Baby Photography</h4>
+                    <p>India's Parenting Brands Awards</p>
+                </div>
+                <div class="award-card glass-panel reveal">
+                    <div class="award-year">2023</div>
+                    <i class="fa-solid fa-camera"></i>
+                    <h4>Best Pre-Wedding Studio</h4>
+                    <p>ShaadiSaga Top Vendor Award</p>
+                </div>
+                <div class="award-card glass-panel reveal">
+                    <div class="award-year">2022</div>
+                    <i class="fa-solid fa-film"></i>
+                    <h4>Best Cinematic Film</h4>
+                    <p>South Asia Wedding Photography Summit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA SECTION ── -->
+    <section class="cta-band reveal">
+        <span class="section-tag" style="margin-bottom:20px; justify-content:center;">Ready to Work Together?</span>
+        <h2>Let's Create Art Together</h2>
+        <p>Book a complimentary consultation with our creative director and let's plan your perfect shoot.</p>
+        <div class="btn-group">
+            <a href="booking.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check" style="margin-right:10px;"></i>Book a Session</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo" style="margin-bottom:22px;">
+                    <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" class="lens-outer" />
+                        <circle cx="50" cy="50" r="25" class="lens-inner" />
+                        <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                        <circle cx="60" cy="40" r="3" class="dot" />
+                    </svg>
+                    <div>
+                        <span class="logo-text">AuroraFrame</span>
+                        <span class="logo-sub">Studios</span>
+                    </div>
+                </a>
+                <p>A luxury photography &amp; cinematography studio based in Mumbai, India. Capturing moments with cinematic perfection since 2021.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html">Book Session</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="package-details.html?pkg=wedding">Wedding Photography</a></li>
+                    <li><a href="package-details.html?pkg=pre-wedding">Pre-Wedding Shoot</a></li>
+                    <li><a href="package-details.html?pkg=baby">Baby Shoot</a></li>
+                    <li><a href="package-details.html?pkg=fashion">Fashion Photography</a></li>
+                    <li><a href="package-details.html?pkg=drone">Drone Photography</a></li>
+                    <li><a href="package-details.html?pkg=corporate">Corporate Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-location-dot" style="color:var(--rose); margin-right:8px;"></i>Bandra West, Mumbai, MH</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-phone" style="color:var(--rose); margin-right:8px;"></i>+91 98765 43210</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-envelope" style="color:var(--rose); margin-right:8px;"></i>info@auroraframestudios.com</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-clock" style="color:var(--rose); margin-right:8px;"></i>Tue–Sun: 10AM – 8PM</li>
+                </ul>
+                <form class="newsletter-form" style="margin-top:25px;">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuroraFrame Studios. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="admin.html" style="color:var(--text-muted);">Admin</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="back-to-top"><i class="fa-solid fa-arrow-up"></i></div>
+    <script src="js/main.js"></script>
+</body>
+</html>

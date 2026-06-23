@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Package Details | AuroraFrame Studios</title>
+    <meta name="description" content="View comprehensive details of our selected photography and film package, including session parameters, timelines, and customer reviews.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Premium Design System stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Splash Loader Screen -->
+    <div id="loader-screen">
+        <div class="loader-logo-wrap">
+            <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" class="lens-outer" />
+                <circle cx="50" cy="50" r="25" class="lens-inner" />
+                <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                <circle cx="60" cy="40" r="3" class="dot" />
+            </svg>
+            <div class="loader-brand">
+                AuroraFrame
+                <span class="loader-sub">Studios</span>
+            </div>
+        </div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Floating Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="40" class="lens-outer" />
+                    <circle cx="50" cy="50" r="25" class="lens-inner" />
+                    <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                    <circle cx="60" cy="40" r="3" class="dot" />
+                </svg>
+                <div>
+                    <span class="logo-text">AuroraFrame</span>
+                    <span class="logo-sub">Studios</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="booking.html" class="btn btn-primary">Book Session</a>
+            </div>
+            <i class="fa-solid fa-bars menu-toggle" id="menu-toggle"></i>
+        </div>
+    </header>
+
+    <!-- Page Title Header -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1920&q=80');">
+        <div class="page-header-content">
+            <h1 id="header-package-title">Package Details</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="active">Details</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Dynamic Package Details Load Container -->
+    <section class="pkg-details-section" style="padding: 100px 0; background: var(--bg-primary);">
+        <div class="grid-container" id="package-details-load">
+            <!-- Dynamic Content Injected here by public/js/main.js -->
+            <div style="text-align: center; padding: 50px;">
+                <i class="fa-solid fa-spinner fa-spin" style="font-size: 2.5rem; color: var(--rose); margin-bottom: 20px;"></i>
+                <p>Retrieving package specifications...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="index.html" class="logo" style="margin-bottom:22px;">
+                    <svg class="af-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" class="lens-outer" />
+                        <circle cx="50" cy="50" r="25" class="lens-inner" />
+                        <polygon points="50,35 60,45 60,55 50,65 40,55 40,45" class="aperture" />
+                        <circle cx="60" cy="40" r="3" class="dot" />
+                    </svg>
+                    <div>
+                        <span class="logo-text">AuroraFrame</span>
+                        <span class="logo-sub">Studios</span>
+                    </div>
+                </a>
+                <p>A luxury photography &amp; cinematography studio based in Mumbai, India. Capturing moments with cinematic perfection since 2021.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html">Book Session</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="package-details.html?pkg=wedding">Wedding Photography</a></li>
+                    <li><a href="package-details.html?pkg=pre-wedding">Pre-Wedding Shoot</a></li>
+                    <li><a href="package-details.html?pkg=baby">Baby Shoot</a></li>
+                    <li><a href="package-details.html?pkg=fashion">Fashion Photography</a></li>
+                    <li><a href="package-details.html?pkg=drone">Drone Photography</a></li>
+                    <li><a href="package-details.html?pkg=corporate">Corporate Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-location-dot" style="color:var(--rose); margin-right:8px;"></i>Bandra West, Mumbai, MH</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-phone" style="color:var(--rose); margin-right:8px;"></i>+91 98765 43210</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-envelope" style="color:var(--rose); margin-right:8px;"></i>info@auroraframestudios.com</li>
+                    <li style="color:var(--text-secondary); font-size:0.9rem;"><i class="fa-solid fa-clock" style="color:var(--rose); margin-right:8px;"></i>Tue–Sun: 10AM – 8PM</li>
+                </ul>
+                <form class="newsletter-form" style="margin-top:25px;">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AuroraFrame Studios. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="admin.html" style="color:var(--text-muted);">Admin</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="back-to-top"><i class="fa-solid fa-arrow-up"></i></div>
+    <script src="js/main.js"></script>
+</body>
+</html>
